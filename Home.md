@@ -20,11 +20,12 @@ It runs on your own computer as a small web app. Your data stays in a single fil
 | Planning | Target allocation, six-month outlook, interactive charts | [Target Allocation](Target-Allocation), [Outlook](Outlook), [Charts](Charts) |
 | Unlisted holdings | Private companies with value checkpoints and valuation search, tax-deferred employee shares | [Private Companies](Private-Companies) |
 | Checking | Compare against your provider's holdings export | [Reconcile](Reconcile) |
+| Phone access | A Telegram bot that pulls prices, sends a snapshot and draws last week's graphs | [Telegram Bot](Telegram-Bot) |
 | Trying it out | A full set of simulated data you can switch on and off | [Test Mode](Test-Mode) |
 
 ## Start here
 
-1. [Getting Started](Getting-Started): run the app and try it with test data.
+1. [Getting Started](Getting-Started): run the app and try it with test data. Or [run it with Docker](Running-with-Docker).
 2. [Transactions](Transactions) or [Importing Transactions](Importing-Transactions): get your own data in.
 3. [Configuration and Data](Configuration-and-Data): where your data lives, backups and privacy.
 4. [Limitations and FAQ](Limitations-and-FAQ): what is and isn't modelled.

@@ -2,6 +2,7 @@
 
 * [Home](Home)
 * [Getting Started](Getting-Started)
+* [Running with Docker](Running-with-Docker)
 
 **Using it**
 
@@ -9,6 +10,7 @@
 * [Transactions](Transactions)
 * [Importing Transactions](Importing-Transactions)
 * [Prices and Exchange Rates](Prices-and-Exchange-Rates)
+* [Telegram Bot](Telegram-Bot)
 * [Charts](Charts)
 * [Reconcile](Reconcile)
 
