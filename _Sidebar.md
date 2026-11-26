@@ -31,5 +31,6 @@
 
 * [Test Mode](Test-Mode)
 * [Configuration and Data](Configuration-and-Data)
+* [Export and Import](Export-and-Import)
 * [Architecture](Architecture)
 * [Limitations and FAQ](Limitations-and-FAQ)
